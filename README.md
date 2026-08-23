@@ -1,5 +1,5 @@
 # Kevon99
-## Kevon99 \ Deiv_Blazk \ Kevin Gonzalez
+## Kevon99 · Deiv_Blazk · Kevin Gonzalez
 
 **Junior Offensive Security | Red Team Enthusiast**
 
