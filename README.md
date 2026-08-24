@@ -12,7 +12,7 @@ I document full exploitation paths from CTF platforms (TryHackMe, Hack The Box),
 | Project | Description |
 |---------|-------------|
 | [api-knowledge-graph](https://github.com/Kevon99/api-knowledge-graph) | API security analysis platform that transforms HTTP traffic into navigable knowledge graphs — *"BloodHound for modern APIs"* |
-| [CTF-Solutions](https://github.com/Kevon99/Labs-Writeups) | Structured write-ups of exploitation paths from TryHackMe & Hack The Box, organized by technique (AD, LFI, XSS, Jenkins, Kubernetes...) |
+| [Labs-Writeups](https://github.com/Kevon99/Labs-Writeups) | Structured write-ups of exploitation paths from TryHackMe & Hack The Box, organized by technique (AD, LFI, XSS, Jenkins, Kubernetes...) |
 | [Hacking-tools](https://github.com/Kevon99/Hacking-tools) | Custom offensive security tooling built in Shell/Python |
 
 ---
