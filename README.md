@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,100:8B0000&height=210&section=header&text=Kevin%20Gonz%C3%A1lez&fontColor=FFFFFF&fontSize=52&desc=Deiv_Blazk%20//%20Offensive%20Security&descSize=18&descAlignY=62&animation=fadeIn" width="100%"/>
 
 <a href="https://github.com/Kevon99">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=800&color=FF0033&center=true&vCenter=true&width=640&lines=Junior+Red+Team+Operator;Active+Directory+%2F%2F+Web+%2F%2F+API+exploitation;Break+in.+Document.+Automate.;Authorized+testing+only." alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=800&color=FF0033&center=true&vCenter=true&width=640&lines=Junior+Red+Team+Operator;Active+Directory+%2F%2F+Web+%2F%2F+API+exploitation;Open+to+junior+Red+Team+%2F+Pentest+roles;Break+in.+Document.+Automate." alt="Typing SVG"/>
 </a>
 
 <br/>
@@ -11,6 +11,8 @@
 <a href="https://github.com/Kevon99"><img src="https://img.shields.io/badge/GitHub-0D0208?style=flat-square&logo=github&logoColor=FF0033"/></a>
 <a href="https://www.linkedin.com/in/kevin-gonz%C3%A1lez-guzman-197a80352/"><img src="https://img.shields.io/badge/LinkedIn-0D0208?style=flat-square&logo=linkedin&logoColor=FF0033"/></a>
 <a href="mailto:kevingonzalezguz11@gmail.com"><img src="https://img.shields.io/badge/Email-0D0208?style=flat-square&logo=gmail&logoColor=FF0033"/></a>
+<br/>
+<img src="https://img.shields.io/badge/Open_to-Red_Team_%2F%2F_Penetration_Testing_roles-8B0000?style=flat-square&labelColor=0D0208"/>
 
 </div>
 
@@ -26,6 +28,22 @@ ROLE="Red Team / Offensive Security"
 DEPTH="recon -> initial access -> privesc -> lateral movement -> domain compromise"
 MINDSET="chain weaknesses, automate the boring, document everything"
 ```
+
+---
+
+## `> stat --highlights`
+
+- **10+ documented attack chains** across TryHackMe, Hack The Box and DockerLabs — full recon-to-root write-ups with remediation
+- **5 custom offensive tools** — recon automation, multi-gigabyte data mining and proxy-aware fuzzing
+- **4 flagship security projects** — from API-security tooling to self-hosted, fully chained attack labs
+- **Full kill chain** — recon, initial access, privilege escalation, lateral movement and domain compromise
+
+**What I bring to a team**
+
+- End-to-end offensive capability across web, API, Active Directory and Linux/Windows infrastructure
+- Professional documentation discipline — every engagement reproducible command-by-command, impact and fix included
+- I build my own tooling instead of waiting for one to exist
+- Self-driven and consistent: a public, auditable track record backed by continuous CTF practice
 
 ---
 
@@ -172,7 +190,16 @@ MINDSET="chain weaknesses, automate the boring, document everything"
 - Building tooling to automate recon and post-exploitation workflows
 - Improving technical English (currently B1, working toward B2)
 
+---
+
+## `> contact --hire`
+
+Open to **junior Red Team / Penetration Testing** opportunities. If you're building an offensive security or AppSec team, let's talk.
+
 <div align="center">
+
+<a href="https://www.linkedin.com/in/kevin-gonz%C3%A1lez-guzman-197a80352/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0D0208?style=for-the-badge&logo=linkedin&logoColor=FF0033"/></a>
+<a href="mailto:kevingonzalezguz11@gmail.com"><img src="https://img.shields.io/badge/Email_Me-0D0208?style=for-the-badge&logo=gmail&logoColor=FF0033"/></a>
 
 <sub>All techniques and tooling are built for educational purposes and authorized security testing only.</sub>
 
