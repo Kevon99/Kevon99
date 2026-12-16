@@ -200,6 +200,8 @@ Open to **junior Red Team / Penetration Testing** opportunities. If you're build
 
 <a href="https://www.linkedin.com/in/kevin-gonz%C3%A1lez-guzman-197a80352/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0D0208?style=for-the-badge&logo=linkedin&logoColor=FF0033"/></a>
 <a href="mailto:kevingonzalezguz11@gmail.com"><img src="https://img.shields.io/badge/Email_Me-0D0208?style=for-the-badge&logo=gmail&logoColor=FF0033"/></a>
+<a href="#"><img src="https://img.shields.io/badge/Download_CV-0D0208?style=for-the-badge&logo=adobeacrobatreader&logoColor=FF0033"/></a>
+<!-- Reemplaza href="#" de arriba con el enlace a tu CV (Google Drive, tu web, o un PDF en tu repo) -->
 
 <sub>All techniques and tooling are built for educational purposes and authorized security testing only.</sub>
 
